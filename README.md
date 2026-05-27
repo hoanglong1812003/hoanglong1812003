@@ -21,7 +21,6 @@ I'm an **Information Technology graduate** pursuing a career as a **Solution Arc
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/huynhhoanglong1812003)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/fcajlong)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hoanglong1812003@gmail.com)
 
 ## ⚡ Fun Facts
 
@@ -29,6 +28,9 @@ I'm an **Information Technology graduate** pursuing a career as a **Solution Arc
 - ⚽ Sports lover
 - 🐱 Cat person
 
+
+## My website
+https://hoanglong1812003.github.io/hoanglong_profile/
 ---
 
 💬 *"A truly capable person is not only strong in their expertise, but also someone who can explain, guide, and inspire others."*
